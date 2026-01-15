@@ -1,0 +1,9 @@
+{
+  "don_enabled": false,
+  "whypray_enabled": false,
+  "don_cooldown_hours": 72,
+  "whypray_cooldown_hours": 120,
+  "don_url": "",
+  "whypray_url": ""
+}
+
